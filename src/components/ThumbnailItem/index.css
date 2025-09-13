@@ -1,0 +1,12 @@
+.btn {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  opacity: 0.5;
+}
+
+.active-btn {
+  border: none;
+  outline: none;
+  background-color: transparent;
+}

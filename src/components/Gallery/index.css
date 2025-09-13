@@ -1,0 +1,41 @@
+/* Write your code here. */
+
+.main-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-container {
+  height: 100vh;
+  font-family: 'Roboto';
+}
+
+.card {
+  box-shadow: 5px 5px 10px rgba(255, 254, 254, 0.904);
+  padding: 20px;
+  margin: 10px;
+}
+
+.image-conatiner {
+  margin: 10px;
+  list-style-type: none;
+  margin-left: 10px;
+  padding-bottom: 10px;
+  display: flex;
+}
+
+h1 {
+  color: #1e293b;
+  padding: 20px;
+  font-size: 30px;
+  margin: 10px;
+}
+
+p {
+  color: #64748b;
+  padding: 20px;
+  font-size: 30px;
+  margin: 10px;
+}
